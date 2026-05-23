@@ -1,0 +1,12 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+app
+*.out
+
+# IDEs and system files
+.vscode/
+.vs/
+.idea/
+.DS_Store
